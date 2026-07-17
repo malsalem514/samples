@@ -20,6 +20,7 @@ class HomePage extends StatelessWidget {
         title: const Text('Testing Sample'),
         actions: [
           TextButton.icon(
+            key: const ValueKey<String>('favorites_nav'),
             onPressed: () {
               context.go(FavoritesPage.fullPath);
             },

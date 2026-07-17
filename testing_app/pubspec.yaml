@@ -16,6 +16,7 @@ dependencies:
 dev_dependencies:
   analysis_defaults:
     path: ../analysis_defaults
+  crypto: ^3.0.7
   integration_test:
     sdk: flutter
   flutter_test:
